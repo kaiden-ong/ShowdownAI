@@ -1,1 +1,3 @@
-.venv/
+/showdown-bot/.env
+/showdown-bot/node_modules/
+/showdown-bot/package-lock.json
