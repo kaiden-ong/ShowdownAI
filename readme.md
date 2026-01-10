@@ -5,10 +5,10 @@ This project aims to create a reinforcement learning model that can play against
 ## What's Done
 
 - So far only logging in has been implemented
+- Sending challenges to players
 
 ## What Still Needs to be Done
 
-- Join battles with real people
 - Log games
 - Create models
 - Train models to play real people
